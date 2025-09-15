@@ -1,0 +1,30 @@
+{
+  "name": "ai-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --exec ts-node src/basic-chat.ts",
+    "build": "tsc",
+    "start": "node dist/basic-chat.js",
+    "chat": "ts-node src/basic-chat.ts",
+    "prompt": "ts-node src/prompt-template.ts",
+    "chain": "ts-node src/chain-example.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^0.3.75",
+    "@langchain/openai": "^0.6.11",
+    "dotenv": "^17.2.2",
+    "langchain": "^0.3.33"
+  },
+  "devDependencies": {
+    "@types/node": "^24.4.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
